@@ -1,5 +1,10 @@
 from models.student import Student
 from models.subject import Subject
+from models.retail import Retail
+from models.recordmanagement import RecordManagement
+from models.entertainment import Entertainment
+from models.politician import Politician
+from models.transaction import Transaction
 from utilities.utilities import write_to_json, write_to_xml
 
 subject = Subject(code = "PRIN143", students=[
@@ -44,7 +49,37 @@ subject = Subject(code = "PRIN143", students=[
     , Student(lastName="VILLANUEVA", firstName="NICHO SEBASTIAN", address="Apalit, Pampanga", reason="Ayaw mag medicine related course.", expectation="Too many to mention.")
 ])
 
-fileName = subject.__class__.__name__.lower()
+#fileName = subject.__class__.__name__.lower()
 
-write_to_xml(subject.as_xml(), fileName)
-write_to_json(subject.as_json(), fileName)
+#write_to_xml(subject.as_xml(), fileName)
+#write_to_json(subject.as_json(), fileName)
+
+#retail = Retail(brandName="Wireless Earphones", prodID=202433693, price=11.99, description="Wireless earphones for more convenience!", category="Gadgets", stock=37)
+#fileName = retail.__class__.__name__.lower()
+
+#write_to_xml(retail.as_xml(), fileName)
+#write_to_json(retail.as_json(), fileName)
+
+#student = RecordManagement(studentID="202433693", name="Victor Eion Manuel", course="BS Information Technology", yearLevel="2", email="victoreion@email.com", status="Enrolled")
+#fileName = student.__class__.__name__.lower()
+
+#write_to_xml(student.as_xml(), fileName)
+#write_to_json(student.as_json(), fileName)
+
+#movie = Entertainment(Name="Pitch Perfect", MovieID="2433693", MoviePrice="11.99", MovieDesc="Pitch Perfect is a 2012 musical comedy following a college freshman who reluctantly joins an all-girls a cappella group, ultimately transforming their traditional performances into modern, high-energy mash-ups to compete at the top of collegiate music competitions.", MovieCategory="Comedy", TicketStock="58")
+#fileName = movie.__class__.__name__.lower()
+
+#write_to_xml(movie.as_xml(), fileName)
+#write_to_json(movie.as_json(), fileName)
+
+#politician = Politician(Name="Franchesca Untalan", Address="Tuktukan, Guiguinto, Bulacan", Age="48", Position="Mayor", Platform="Healthcare Reforming")
+#fileName = politician.__class__.__name__.lower()  
+
+#write_to_xml(politician.as_xml(), fileName)
+#write_to_json(politician.as_json(), fileName)
+
+#transaction = Transaction(transactionID="60375960993150", accountNumber="202433693", date="2026-02-14", transactionType="Deposit", amount="5000.00", remainingBalance="15000.00")
+#fileName = transaction.__class__.__name__.lower()  
+
+#write_to_xml(transaction.as_xml(), fileName)
+#write_to_json(transaction.as_json(), fileName)
